@@ -10,7 +10,7 @@
 
 ## Requirements
 
-Android 9+. Use `UniversalSpeaker_v0.1_armeabi-v7a.apk` on 32-bit devices and `UniversalSpeaker_v0.1_arm64-v8a.apk` on 64-bit ones.
+Android 9+. Use `AirShit_v0.1_armeabi-v7a.apk` on 32-bit devices and `AirShit_v0.1_arm64-v8a.apk` on 64-bit ones.
 
 ## Setup
 
